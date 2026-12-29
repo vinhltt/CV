@@ -421,17 +421,11 @@ p{
 ======================================================*/
 
 #skills {
-    background-image: url("../img/bg-stats.jpg");
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
-}
-
-.skill-cover {
-    background-color: rgba(31, 31, 31, 0.68); 
+    background: #e3f2fd;
 }
 
 .skill-cover h3{
+  color: #343a40;
   font-family: "hind", sans-serif;
   font-size: 35px;
   margin-bottom: 40px;
@@ -440,8 +434,10 @@ p{
 .skill-item {
     padding: 20px 0;
     margin-bottom: 30px;
-    background: rgba(144, 144, 144, 0.78);
+    background: #fff;
+    border: 1px solid #bbdefb;
     border-radius: 2rem;
+    box-shadow: 0 2px 6px rgba(33, 150, 243, 0.15);
 }
 
 .skill-item i {
@@ -458,10 +454,10 @@ p{
 }
 
 .skill-item p {
-    color: #fff;
+    color: #495057;
     font-family: "hind", sans-serif;
     /*text-transform: uppercase;*/
-    font-weight: 300;
+    font-weight: 400;
     margin-top: 0;
 }
 
@@ -800,4 +796,29 @@ p{
 }
 .resume-item .card{
     border-radius: 1.5rem;
+}
+
+/* Pins the project link to the bottom left of the card, level with its neighbours. */
+.resume-item .project-link {
+    margin-bottom: 0;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+@media (min-width: 1200px) {
+    .resume-item .resume-footer {
+        display: flex;
+        justify-content: space-between;
+    }
+    .resume-item .resume-footer .resume-date {
+        flex-shrink: 0;
+        margin-left: 1rem;
+    }
+}
+
+/* The template's 18rem minimum pushes the date out of narrow cards. */
+section.resume-section .resume-item .card .resume-date {
+    min-width: 0;
 }
