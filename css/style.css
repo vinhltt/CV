@@ -248,7 +248,8 @@ p{
     background: #f5f5f5;
   }
 
-  #experience .card h4{
+  #experience .card h4,
+  #build-to-learn .card h4{
     font-family: 'Roboto Condensed', sans-serif;
     text-transform: none;
     color:#555;
